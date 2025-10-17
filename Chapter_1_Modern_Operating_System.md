@@ -16,3 +16,11 @@ Proses Program yang sedang dieksekusi Merupakan unit kerja dasar dalam sistem op
 adalah bagian dari sistem operasi (OS) yang bertanggung jawab untuk mengelola siklus hidup proses. Ini mencakup tugas-tugas penting seperti membuat, menjadwalkan, menghentikan, dan mengoordinasikan proses yang sedang berjalan di komputer untuk memastikan efisiensi dan kinerja sistem yang optimal. 
 ## Section 1.8: Manajemen Memori
 Tujuan Mengalokasikan memori utama secara efisien, melindungi ruang alamat proses, dan memastikan performa sistem yang baik.
+## Section 1.9: Manajemen File Sistem Operasi
+adalah Menyediakan mekanisme untuk menyimpan, mengakses, mengorganisir, dan melindungi data pada media penyimpanan sekunder.
+## Section 1.10: Manajemen Perangkat
+Mengelola semua perangkat I/O (input/output) seperti printer, hard disk,keyboard.
+## Section 1.11: Keamanan dan Proteksi Sistem Operasi
+Mekanisme internal untuk mengontrol akses program, proses, atau pengguna ke sumber daya sistem yang ditentukan oleh OS, keamanan ialah Perlindungan terhadap ancaman eksternal dan internal, termasuk otentikasi (verifikasi identitas), otorisasi (hak akses), dan enkripsi.
+## Section 1.12: Kesimpulan
+Sistem Operasi adalah perangkat lunak fundamental yang menjadi inti dari setiap sistem komputasi modern,Peran utamanya terbagi menjadi dua Manajer Sumber Daya dan Penyedia Platform.
